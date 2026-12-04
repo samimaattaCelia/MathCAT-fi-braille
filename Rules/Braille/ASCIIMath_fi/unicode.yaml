@@ -98,7 +98,7 @@
  - "ä": [T: "ä"]                                # FI: Finnish alphabet
  - "ö": [T: "ö"]                                # FI: Finnish alphabet
  - "{": [T: "{"]                         # 0x7b
- - "|": [T: "|"]                         # 0x7c
+ - "|": [T: "𝐖|𝐖"]                         # 0x7c
  - "}": [T: "}"]                         # 0x7d
  - "~": [T: "~"]                         # 0x7e
  - "€": [T: "𝐖€"]                         # 0x80 # FI: added euro
