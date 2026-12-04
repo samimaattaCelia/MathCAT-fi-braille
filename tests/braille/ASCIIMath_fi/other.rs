@@ -85,6 +85,18 @@ fn norm() -> Result<()> {
 }
 
 #[test]
+fn vector_length() -> Result<()> {
+    let expr = r#"<math>
+        <mo>|</mo>
+        <mover><mi>x</mi><mo stretchy="false">&#x2192;</mo></mover>
+        <mo>|</mo>
+    </math>"#;
+    test_braille("ASCIIMath_fi", expr, r"|vec x|")?;
+    return Ok(());
+
+}
+
+#[test]
 fn text_and_space() -> Result<()> {
     let expr = r#"<math>
         <mi>a</mi>
