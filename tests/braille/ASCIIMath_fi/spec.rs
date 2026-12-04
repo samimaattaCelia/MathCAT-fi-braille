@@ -392,7 +392,7 @@ fn p23_logical_or () -> Result<()> {
 
 #[test]
 fn p23_logical_implication () -> Result<()> {
-    let expr = r#"<math><mi>p</mi><mo>&#8594;</mo><mi>q</mi></math>"#;
+    let expr = r#"<math><mi>p</mi><mo>&#8658;</mo><mi>q</mi></math>"#;
     test_braille("ASCIIMath_fi", expr, r"p --> q")?;
     return Ok(());
 
