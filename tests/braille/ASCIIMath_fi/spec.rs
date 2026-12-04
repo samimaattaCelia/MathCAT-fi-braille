@@ -108,7 +108,7 @@ fn p12_whole_numbers () -> Result<()> {
 #[test]
 fn p13_pi () -> Result<()> {
     let expr = r#"<math><mi>&#x3C0;</mi><mo>&#x2248;</mo><mn>3</mn><mo>,</mo><mn>14</mn></math>"#;
-    test_braille_prefs("ASCIIMath", vec![("DecimalSeparators", ","), ("BlockSeparators", ". ")], expr, r"~p ~~3,14")?;
+    test_braille_prefs("ASCIIMath_fi", vec![("DecimalSeparators", ","), ("BlockSeparators", ". ")], expr, r"~p ~~3,14")?;
     return Ok(());
 
 }
